@@ -5,8 +5,9 @@
 [![Reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911/MakeFunWithSuuto/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911-202612172124/reward.svg)](https://make.fun/competitions/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911)
 
 A deterministic paper-trading bot for the pump.fun bonding-curve replay (`agent-fun/replay/v2`,
-`pumpfun-forward-6h`, ranked by `net_pnl`). It runs on Node 22 as `node main.ts` with no
-dependencies.
+`pumpfun-forward-6h`, ranked by `net_pnl`), entered in the
+[make.fun bounty](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911).
+It runs on Node 22 as `node main.ts` with no dependencies.
 
 ## What it trades
 
